@@ -21,13 +21,13 @@ API Integration: Fetch / Axios
 
 The Varnan Home Page is a modern, single-page responsive web app showcasing:
 
-Pixel-perfect design inspired by the provided Figma reference.
+Pixel-perfect design inspired by the provided Figma reference
 
-Interactive and animated UI using Framer Motion.
+Interactive and animated UI using Framer Motion
 
-A fully functional Contact Form with front-end validation and API integration.
+A fully functional Contact Form with front-end validation and API integration
 
-Responsive layout optimized for mobile, tablet, mini desktop, and desktop screens.
+Responsive layout optimized for mobile, tablet, mini desktop, and desktop screens
 
 ✉️ Contact Form API Integration
 
@@ -56,15 +56,15 @@ POST https://vernanbackend.ezlab.in/api/contact-us/
 
 ✅ Form Validation Rules
 
-All fields (Name, Email, Phone, Message) are required.
+All fields (Name, Email, Phone, Message) are required
 
-Email format is validated on the front-end before submission.
+Email format is validated on the front end before submission
 
-Displays "Form Submitted" on successful API response (status 200).
+Displays "Form Submitted" on successful API response (status 200)
 
-Prevents submission when fields are empty or invalid.
+Prevents submission when fields are empty or invalid
 
-Optional features include:
+Optional enhancements:
 
 Loading indicator during API request
 
@@ -76,13 +76,13 @@ Success/error message animations
 
 The layout adapts seamlessly across all screen sizes:
 
-Mobile (≤ 640px) — Optimized stacked layout with fluid spacing.
+Mobile (≤ 640px) — Optimized stacked layout with fluid spacing
 
-Tablet (641px–1024px) — Balanced design with restructured sections.
+Tablet (641px–1024px) — Balanced design with restructured sections
 
-Mini Desktop (1025px–1366px) — Compact horizontal layout.
+Mini Desktop (1025px–1366px) — Compact horizontal layout
 
-Desktop (≥ 1367px) — Full-width layout matching Figma structure.
+Desktop (≥ 1367px) — Full-width layout matching Figma structure
 
 ✨ Additional Features
 
@@ -106,28 +106,20 @@ src/
 
 ⚙️ Environment Variables
 
-To configure API endpoint (optional enhancement):
+To configure the API endpoint (optional enhancement):
 
 REACT_APP_API_URL=https://vernanbackend.ezlab.in/api/contact-us/
 
 🧪 Running Locally
-
-Clone the repository
-
-git clone 
+1️⃣ Clone the repository
+git clone https://github.com/rjnabhishek/EZ-Assignment.git
 cd varnan-assignment
 
-
-Install dependencies
-
+2️⃣ Install dependencies
 npm install
 
-
-Start development server
-
+3️⃣ Start development server
 npm run dev
 
-
-Build for production
-
+4️⃣ Build for production
 npm run build
